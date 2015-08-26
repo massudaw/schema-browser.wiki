@@ -35,3 +35,13 @@ Welcome to the schema-browser wiki!
     
    Example ([int],[(int,=int)],[int,int])
 
+# Constraints
+
+## PKConstraint 
+Enforce uniqueness over the key product and also non nulability
+
+## UniqueConstraint
+Enforce uniqueness over the key product
+
+## Referenced Constraint
+When the reference field constains a constraint that contains the origin pk the target subset is also constrained
